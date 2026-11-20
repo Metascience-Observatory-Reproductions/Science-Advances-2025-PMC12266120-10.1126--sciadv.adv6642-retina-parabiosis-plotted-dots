@@ -124,6 +124,30 @@ Fig. 2C, RBC total sprouting length (µm), 12 dots per group (stretch starting a
 <tr><td>12</td><td>10.1</td><td>10.1</td><td>54.8</td><td>54.8</td><td>164.6</td><td>164.6</td><td>204.8</td><td>204.8</td></tr>
 </table>
 
+## Figure overlays
+
+Red ring: a published dot that the generator reproduces. Black `+`: the generated value, at the dot's own x position and the page position of the generated y value. Grey ring: an extracted dot that is not reproduced (`python make_overlays.py`; the close-ups show that each `+` sits in the centre of its ring).
+
+![Figure 2: 226 of 344 points reproduced](overlays/figure_2_overlay.png)
+
+Figure 2 of Liu et al. 2025 (CC BY 4.0), with markers added.
+
+![Figure 2B: 106 of 128 points reproduced](overlays/figure_2_zoom_B.png)
+
+Figure 2 (panel B) of Liu et al. 2025 (CC BY 4.0), with markers added.
+
+![Figure 5: 136 of 144 points reproduced](overlays/figure_5_overlay.png)
+
+Figure 5 of Liu et al. 2025 (CC BY 4.0), with markers added.
+
+![Figure 5B scotopic: 92 of 96 points reproduced](overlays/figure_5_zoom_scotopic.png)
+
+Figure 5 (panel B, scotopic) of Liu et al. 2025 (CC BY 4.0), with markers added.
+
+![Figure 5B photopic: 44 of 48 points reproduced](overlays/figure_5_zoom_photopic.png)
+
+Figure 5 (panel B, photopic) of Liu et al. 2025 (CC BY 4.0), with markers added.
+
 ## Supporting observations (`python checks.py`)
 
 1. **Round bounds.** The 84 bounds fitted without rounding lie within 0.0037 pt of values with at most 1 decimal (one pair 3 decimals).
@@ -202,6 +226,7 @@ cover the rest of the reproduction.
 | `compare.csv`, `not_reproduced.csv` | written by `replay.py`: published, generated, diff per dot |
 | `extract_points.py`, `scan_pdf.py` | read the PDF (need PyMuPDF and the PDF in `sources/`) |
 | `fit_groups.py`, `null_seeds.py`, `screen/` | how the recipe was found; saved outputs |
+| `make_overlays.py`, `overlays/` | draws rings and `+` markers on the published figures (needs PyMuPDF, matplotlib, the PDF in `sources/`; run `replay.py` first); the PNGs shown above |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, `replay.R`, and the `compare.csv` they write |
 
 ## Run
@@ -210,6 +235,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
+python make_overlays.py
 Rscript replay.R
 cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```

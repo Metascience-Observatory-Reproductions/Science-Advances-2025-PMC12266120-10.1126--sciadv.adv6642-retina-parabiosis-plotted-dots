@@ -1,4 +1,5 @@
 numpy
 scipy
-# optional, only for extract_points.py and scan_pdf.py (they read the article PDF in sources/):
-# pymupdf
+# pymupdf: extract_points.py, scan_pdf.py and make_overlays.py read the article PDF in sources/; matplotlib: make_overlays.py
+pymupdf
+matplotlib
