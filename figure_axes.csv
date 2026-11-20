@@ -1,0 +1,8 @@
+panel,ylabel,page,tick_labels,tick_y_pt,value_at_y0,value_per_pt,pt_per_unit,max_tick_residual
+Fig2B,Scotopic a-wave amplitude (uV),4,0 50 100,189.1830 172.3880 155.5909,563.178108,-2.97689021,0.335921,2.00e-03
+Fig2C,RBC total sprouting length (um),4,0 100 200,268.7650 249.8110 230.8560,1417.949493,-5.27579356,0.189545,1.84e-03
+Fig2D,HC total sprouting length (um),4,0 50 100 150,338.5985 325.6020 312.6060 299.6120,1302.745812,-3.84747115,0.259911,3.29e-03
+Fig2E,GFAP-positive area field(%),4,0 2 4 6,407.4520 393.2010 378.9485 364.6980,57.180441,-0.14033662,7.125724,9.06e-05
+Fig2F,The number of microglia,4,0 2 4 6,474.7205 461.4340 448.1455 434.8590,71.454810,-0.15051969,6.643649,9.14e-05
+Fig5B_scotopic,Scotopic a-wave Amplitude (uV),9,0 50 100,120.2927 101.7597 83.2267,324.536646,-2.69789178,0.370660,5.49e-05
+Fig5B_photopic,(no axis title printed; tick labels 0 to 15),9,0 5 10 15,119.6920 106.2052 92.7183 79.2315,44.373628,-0.37073174,2.697368,6.79e-06

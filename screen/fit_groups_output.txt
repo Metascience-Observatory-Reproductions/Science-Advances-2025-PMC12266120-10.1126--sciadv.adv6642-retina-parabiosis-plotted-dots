@@ -1,0 +1,50 @@
+Fig2B 0.01 Yiso n=8 matched=8 full 2 8 25 
+Fig2B 0.01 Yhet n=8 matched=8 full 10 5.4 19.4 
+Fig2B 0.01 Ahet n=8 matched=8 full 2 5.4 14.5 
+Fig2B 0.01 Aiso n=8 matched=8 full 10 1.3 8.2 
+Fig2B 0.1 Yiso n=8 matched=3 none    
+Fig2B 0.1 Yhet n=8 matched=3 none    
+Fig2B 0.1 Ahet n=8 matched=8 full 2 16.5 37.0 
+Fig2B 0.1 Aiso n=8 matched=8 full 10 14 21 
+Fig2B 1 Yiso n=8 matched=5 partial 2 56 135 1 2 7
+Fig2B 1 Yhet n=8 matched=8 full 10 40 116 
+Fig2B 1 Ahet n=8 matched=8 full 18 35 84 
+Fig2B 1 Aiso n=8 matched=8 full 26 25 55 
+Fig2B 3 Yiso n=8 matched=8 full 2 78 145 
+Fig2B 3 Yhet n=8 matched=5 partial 10 56 136 5 6 7
+Fig2B 3 Ahet n=8 matched=8 full 18 43 98 
+Fig2B 3 Aiso n=8 matched=8 full 26 29 60 
+Fig2C - Yiso n=12 matched=12 full 2 2.3 16.0 
+Fig2C - Yhet n=12 matched=12 full 2 25 77 
+Fig2C - Ahet n=12 matched=12 full 2 77 230 
+Fig2C - Aiso n=12 matched=12 full 2 104 280 
+Fig2D - Yiso n=12 matched=12 full 2 2.2 20.0 
+Fig2D - Yhet n=12 matched=12 full 14 15 40 
+Fig2D - Ahet n=12 matched=3 none    
+Fig2D - Aiso n=12 matched=12 full 14 63 199 
+Fig2E - Yiso n=12 matched=12 full 2 0.908 3.000 
+Fig2E - Yhet n=12 matched=12 full 14 1.3 4.4 
+Fig2E - Ahet n=12 matched=3 none    
+Fig2E - Aiso n=12 matched=12 full 2 3.4 7.4 
+Fig2F - Yiso n=18 matched=4 none    
+Fig2F - Yhet n=18 matched=4 none    
+Fig2F - Ahet n=18 matched=4 none    
+Fig2F - Aiso n=18 matched=4 none    
+Fig5B_scotopic 0.01 Young n=8 matched=8 full 26 10 25 
+Fig5B_scotopic 0.01 Aged n=8 matched=8 full 42 2.5 8.0 
+Fig5B_scotopic 0.01 AR n=8 matched=8 full 34 4 14 
+Fig5B_scotopic 0.1 Young n=8 matched=8 full 2 24 60 
+Fig5B_scotopic 0.1 Aged n=8 matched=8 full 18 15 22 
+Fig5B_scotopic 0.1 AR n=8 matched=8 full 2 19 39 
+Fig5B_scotopic 1 Young n=8 matched=6 partial 2 51 120 1 6
+Fig5B_scotopic 1 Aged n=8 matched=8 full 18 23 50 
+Fig5B_scotopic 1 AR n=8 matched=8 full 2 30 89 
+Fig5B_scotopic 3 Young n=8 matched=6 partial 2 70 139 2 6
+Fig5B_scotopic 3 Aged n=8 matched=8 full 18 33 65 
+Fig5B_scotopic 3 AR n=8 matched=8 full 10 48 101 
+Fig5B_photopic 3 Young n=8 matched=8 full 2 4.3 11.4 
+Fig5B_photopic 3 Aged n=8 matched=8 full 18 3.2 10.4 
+Fig5B_photopic 3 AR n=8 matched=8 full 10 4.0 9.6 
+Fig5B_photopic 10 Young n=8 matched=5 partial 2 5.3 19.0 2 3 6
+Fig5B_photopic 10 Aged n=8 matched=7 partial 2 4.2 13.2 4
+Fig5B_photopic 10 AR n=8 matched=8 full 2 4.8 15.4 

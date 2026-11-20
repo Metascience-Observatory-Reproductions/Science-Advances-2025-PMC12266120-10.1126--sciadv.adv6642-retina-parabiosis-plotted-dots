@@ -1,0 +1,8 @@
+seed 123: 41 of 50 groups match >= 5 dots on a line whose lo and hi are round to at most 1 decimal
+seed 1: 0 of 50 groups match >= 5 dots on a line whose lo and hi are round to at most 1 decimal
+seed 2: 0 of 50 groups match >= 5 dots on a line whose lo and hi are round to at most 1 decimal
+seed 42: 0 of 50 groups match >= 5 dots on a line whose lo and hi are round to at most 1 decimal
+seed 124: 0 of 50 groups match >= 5 dots on a line whose lo and hi are round to at most 1 decimal
+seed 321: 0 of 50 groups match >= 5 dots on a line whose lo and hi are round to at most 1 decimal
+seed 2024: 1 of 50 groups match >= 5 dots on a line whose lo and hi are round to at most 1 decimal
+seed 12345: 1 of 50 groups match >= 5 dots on a line whose lo and hi are round to at most 1 decimal
